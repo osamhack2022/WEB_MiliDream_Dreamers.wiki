@@ -78,6 +78,9 @@ $ sudo mysql -u test -p < backend/base.sql
     📄 README.md
 ```
 
+## DB Diagram
+![db_diagram](https://user-images.githubusercontent.com/67897841/199261279-fcf5cfba-e21c-4fdf-a330-758dcdfd0295.png)
+
 ## DB 구성
 ### Class
 
